@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kannada Hindi Alphabet Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Kannada → Hindi Quiz</h1>
+
+        <div id="start-screen">
+
+            <label>Select Number of Questions</label>
+<input
+    type="number"
+    id="question-count"
+    min="5"
+    max="47"
+    placeholder="Enter number of questions"
+/>
+            
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+
+            <h2 id="question-number"></h2>
+
+            <div id="letter"></div>
+
+            <div id="options"></div>
+
+            <div id="feedback"></div>
+
+            <button id="next-btn" class="hidden">
+                Next Question
+            </button>
+
+        </div>
+
+        <div id="result-screen" class="hidden">
+
+            <h2>Quiz Complete!</h2>
+
+            <h3 id="final-score"></h3>
+
+            <button onclick="location.reload()">
+                Restart
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
